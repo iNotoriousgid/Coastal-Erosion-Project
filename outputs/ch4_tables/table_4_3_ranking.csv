@@ -1,0 +1,5 @@
+Indicator,Low (1),Medium (2),High (3)
+Geomorphology (geology),Consolidated bedrock (none present),Till / diamicton; alluvium,"Sand & gravel, Crag, raised marine"
+Retreat rate (m/yr),< 0.5,0.5 - 2.0,> 2.0
+Elevation (m AOD),> 10,5 - 10,< 5
+Slope (degrees),> 5,2 - 5,< 2

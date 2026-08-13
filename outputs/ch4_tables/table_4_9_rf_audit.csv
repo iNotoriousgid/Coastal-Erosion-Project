@@ -1,0 +1,5 @@
+Indicator,Expert weight (W1),RF importance,Expert rank,RF rank
+Retreat rate,0.3,0.839,1,1
+Slope,0.16,0.109,4,2
+Elevation,0.24,0.027,3,3
+Geomorphology,0.3,0.025,1,4

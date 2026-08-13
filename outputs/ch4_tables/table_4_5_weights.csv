@@ -1,0 +1,5 @@
+Indicator,W1: Baseline,W2: Equal,W3: Geology-emphasis
+Geomorphology (geology),0.3,0.25,0.4
+Retreat rate,0.3,0.25,0.3
+Elevation,0.24,0.25,0.2
+Slope,0.16,0.25,0.1

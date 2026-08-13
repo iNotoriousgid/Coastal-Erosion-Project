@@ -1,0 +1,4 @@
+Class,W1 Baseline (absolute),W2 Equal (absolute),W3 Geology-emph (absolute),Relative (quantile)
+Low,0,0,0,10
+Medium,10,10,9,10
+High,23,23,24,13
